@@ -1,0 +1,21 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>TV Celular</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>📺 TV Celular</h1><input id="busca" type="search" placeholder="Buscar canal..."></header>
+<p id="atual">Escolha um canal abaixo</p>
+<div id="modal" hidden>
+  <div id="janela">
+    <video id="player" controls playsinline></video>
+    <div id="barra">
+      <button id="fav">☆ Favorite</button>
+      <button id="share">↗ Share</button>
+      <button id="pip">🗔 Janela</button>
+      <button id="full">⛶ Tela cheia</button>
+      <button id="fechar">✕</button>
+    </div>
+  </div>
+</div>
+
+<div id="conteudo"><aside id="lado"></aside><main id="lista"></main></div>
+<script src="https://cdn.jsdelivr.net/npm/hls.js@1"></script>
+<script src="app.js"></script>
+</body></html>
