@@ -57,10 +57,10 @@ carregar().catch(()=>$('atual').textContent='Erro ao carregar canais. Confira a 
 let canalAtual='';
 const _tocar=tocar;tocar=(u,n)=>{canalAtual=n;_tocar(u,n);atualizarFav()};
 function favoritos(){return JSON.parse(localStorage.getItem('favs')||'[]')}
-function atualizarFav(){$('fav').textContent=(favoritos().includes(canalAtual)?'★':'☆')+' Favorite'}
+function atualizarFav(){$('fav').textContent=(favoritos().includes(canalAtual)?'★':'☆')+' Favorito';$('fav').classList.toggle('on',favoritos().includes(canalAtual))}
 $('fav').onclick=()=>{let f=favoritos();f=f.includes(canalAtual)?f.filter(x=>x!==canalAtual):[...f,canalAtual];localStorage.setItem('favs',JSON.stringify(f));atualizarFav()};
-$('share').onclick=()=>{const dados={title:canalAtual,text:'Assistindo '+canalAtual+' na TV Celular',url:location.href};navigator.share?navigator.share(dados):navigator.clipboard.writeText(dados.url)};
-$('full').onclick=()=>{const j=$('janela');j.requestFullscreen?j.requestFullscreen():$('player').webkitEnterFullscreen&&$('player').webkitEnterFullscreen()};
-$('pip').onclick=async()=>{try{await $('player').requestPictureInPicture()}catch(e){alert('Janela flutuante não disponível neste navegador')}};
+$('share').onclick=async()=>{const d={title:canalAtual,text:'Assistindo '+canalAtual+' na ORBITV',url:location.href};try{if(navigator.share)await navigator.share(d);else{await navigator.clipboard.writeText(d.url);$('share').textContent='✓ Link copiado';setTimeout(()=>$('share').textContent='↗ Compartilhar',2000)}}catch(e){}};
+$('full').onclick=async()=>{const v=$('player');try{if(document.fullscreenElement)await document.exitFullscreen();else if(v.requestFullscreen)await v.requestFullscreen();else if(v.webkitEnterFullscreen)v.webkitEnterFullscreen();else alert('Tela cheia não disponível neste navegador')}catch(e){try{v.webkitEnterFullscreen&&v.webkitEnterFullscreen()}catch(_){}}};
+$('pip').onclick=async()=>{const v=$('player');try{if(document.pictureInPictureElement)await document.exitPictureInPicture();else if(v.requestPictureInPicture)await v.requestPictureInPicture();else if(v.webkitSetPresentationMode)v.webkitSetPresentationMode('picture-in-picture');else alert('Janela flutuante não disponível neste navegador')}catch(e){alert('Não deu pra abrir a janela flutuante. Toca no play do canal primeiro.')}};
 $('fechar').onclick=()=>{$('player').pause();$('modal').hidden=true};
 $('modal').addEventListener('click',e=>{if(e.target.id==='modal')$('fechar').click()});

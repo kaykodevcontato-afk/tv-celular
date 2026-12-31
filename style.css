@@ -54,3 +54,10 @@ input{background:#0d1626;color:#fff;border:1px solid #1d3a5f;outline:none}input:
 .canal:active{transform:scale(.96);border-color:#00d4ff}
 section h2{letter-spacing:1px}section h2::before{content:"▸ ";color:#00d4ff}
 #janela{border-color:#1d3a5f;box-shadow:0 0 60px rgba(0,212,255,.35)}
+
+#barra{gap:8px;padding:12px}
+#barra button{background:#101c30;border:1px solid #23405f;border-radius:999px;padding:10px 14px;font-size:14px;font-weight:600}
+#barra button:active{transform:scale(.96);border-color:#00d4ff}
+#fav.on{background:linear-gradient(90deg,#ffb300,#ff7a00);color:#1a1000;border-color:transparent}
+#fechar{width:42px;height:42px;padding:0!important;border-radius:50%!important}
+@media(max-width:560px){#barra button{flex:1 1 42%;padding:11px 6px;font-size:13px}#fechar{flex:none}}
