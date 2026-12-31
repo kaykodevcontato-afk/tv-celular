@@ -28,3 +28,17 @@ video{width:100%;aspect-ratio:16/9;background:#000;position:sticky;top:96px;z-in
 #lado button.on{background:#00b4ff;color:#001;font-weight:700}
 #lista{flex:1;min-width:0}
 @media(max-width:560px){#lado{width:92px}#lado button{font-size:12px;padding:8px 6px}.grade{grid-template-columns:repeat(auto-fill,minmax(86px,1fr))}}
+
+html,body{max-width:100%;overflow-x:hidden}
+header{padding:10px 12px}header h1{font-size:20px}
+#conteudo{width:100%;max-width:1400px;margin:0 auto}
+#lista{padding:10px}
+section h2{margin:14px 2px 8px}
+.grade{grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px}
+.canal{min-height:118px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;overflow:hidden;padding:8px 6px}
+.canal img,.semlogo{width:56px;height:56px;flex:none}
+.canal span{width:100%;font-size:12px;line-height:1.25;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+#lado button{overflow-wrap:anywhere;line-height:1.25}
+#barra{justify-content:flex-start}
+@media(max-width:560px){#lado{width:86px;padding:8px 4px}.grade{grid-template-columns:repeat(auto-fill,minmax(80px,1fr))}.canal{min-height:108px}.canal img,.semlogo{width:48px;height:48px}}
+@media(min-width:900px){#lado{width:170px}.grade{grid-template-columns:repeat(auto-fill,minmax(120px,1fr))}}
