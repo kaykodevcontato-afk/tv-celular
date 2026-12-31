@@ -61,3 +61,4 @@ section h2{letter-spacing:1px}section h2::before{content:"▸ ";color:#00d4ff}
 #fav.on{background:linear-gradient(90deg,#ffb300,#ff7a00);color:#1a1000;border-color:transparent}
 #fechar{width:42px;height:42px;padding:0!important;border-radius:50%!important}
 @media(max-width:560px){#barra button{flex:1 1 42%;padding:11px 6px;font-size:13px}#fechar{flex:none}}
+#lado{position:static;max-height:none;overflow:visible}
