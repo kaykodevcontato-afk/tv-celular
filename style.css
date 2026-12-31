@@ -42,3 +42,15 @@ section h2{margin:14px 2px 8px}
 #barra{justify-content:flex-start}
 @media(max-width:560px){#lado{width:86px;padding:8px 4px}.grade{grid-template-columns:repeat(auto-fill,minmax(80px,1fr))}.canal{min-height:108px}.canal img,.semlogo{width:48px;height:48px}}
 @media(min-width:900px){#lado{width:170px}.grade{grid-template-columns:repeat(auto-fill,minmax(120px,1fr))}}
+
+body{background:radial-gradient(1000px 500px at 80% -10%,#123a6b 0,transparent 60%),radial-gradient(800px 400px at 0 0,#2a1454 0,transparent 55%),#05070f}
+header{background:rgba(5,8,18,.88);backdrop-filter:blur(10px);border-bottom:1px solid #1d3a5f}
+h1{letter-spacing:3px;font-weight:900}h1 span{color:#00d4ff;text-shadow:0 0 18px #00d4ff}
+.slogan{margin:2px 0 10px;color:#8fb8d8;font-size:13px;letter-spacing:1px}
+input{background:#0d1626;color:#fff;border:1px solid #1d3a5f;outline:none}input:focus{border-color:#00d4ff;box-shadow:0 0 0 3px rgba(0,212,255,.2)}
+#lado button{background:rgba(16,28,48,.85);border:1px solid #1a2f4d}
+#lado button.on{background:linear-gradient(90deg,#00d4ff,#7b2ff7);color:#fff;box-shadow:0 0 16px rgba(0,212,255,.45)}
+.canal{background:linear-gradient(160deg,rgba(22,38,66,.95),rgba(10,16,32,.95));border:1px solid #1d3a5f;transition:.15s}
+.canal:active{transform:scale(.96);border-color:#00d4ff}
+section h2{letter-spacing:1px}section h2::before{content:"▸ ";color:#00d4ff}
+#janela{border-color:#1d3a5f;box-shadow:0 0 60px rgba(0,212,255,.35)}
